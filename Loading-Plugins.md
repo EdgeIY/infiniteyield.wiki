@@ -29,6 +29,7 @@ Once you've done that, you need to load the plugin in Infinite Yield.
 ![](https://vgy.me/eWHi6B.png)
 
 6. Click X on the **Add Plugins** window, **Close** then the cog in Infinite Yield 
+
 ![](https://vgy.me/B755pb.png)
 
 Now you should be able to use the commands you made in your plugin!
