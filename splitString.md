@@ -1,5 +1,3 @@
-# splitString
-
 ## Documentation
 
 ```
