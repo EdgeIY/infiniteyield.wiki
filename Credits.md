@@ -7,4 +7,4 @@
 * [Greenman](https://v3rmillion.net/member.php?action=profile&uid=433274)#0001
 
 ## Core Function Docs
-* [ZWolf](https://v3rmillion.net/member.php?action=profile&uid=445039)#3762
+* [Zwolf](https://v3rmillion.net/member.php?action=profile&uid=445039)#3762
