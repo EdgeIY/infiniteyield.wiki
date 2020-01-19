@@ -1,12 +1,12 @@
 **Infinite Yield**
-* [Home](#)
-* [Credits](#)
+* [Home](https://github.com/EdgeIY/infiniteyield/wiki)
+* [Credits](https://github.com/EdgeIY/infiniteyield/wiki/Credits)
 
 **Plugins**
-* [Creating A Plugin](#)
-* [Adding Commands To A Plugin](#)
-* [Infinite Yield's Core Functions](#)
-* [Loading Plugins](#)
+* [Creating A Plugin](https://github.com/EdgeIY/infiniteyield/wiki/Creating-A-Plugin)
+* [Adding Commands To A Plugin](https://github.com/EdgeIY/infiniteyield/wiki/Adding-Commands-To-A-Plugin)
+* [Infinite Yield's Core Functions](https://github.com/EdgeIY/infiniteyield/wiki/Infinite-Yield's-Core-Functions)
+* [Loading Plugins](https://github.com/EdgeIY/infiniteyield/wiki/Loading-Plugins)
 
 **Core Functions**
 * [getstring](#)
