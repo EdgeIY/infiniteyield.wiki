@@ -27,7 +27,6 @@
 * [execCmd](https://github.com/EdgeIY/infiniteyield/wiki/execCmd)
 * [addbind](https://github.com/EdgeIY/infiniteyield/wiki/addbind)
 * [addspawn](https://github.com/EdgeIY/infiniteyield/wiki/addspawn)
-* [getPlayersByName](https://github.com/EdgeIY/infiniteyield/wiki/getPlayersByName)
 * [round](https://github.com/EdgeIY/infiniteyield/wiki/round)
 * [ESP](https://github.com/EdgeIY/infiniteyield/wiki/ESP)
 * [CHMS](https://github.com/EdgeIY/infiniteyield/wiki/CHMS)
