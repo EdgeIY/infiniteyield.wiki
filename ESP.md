@@ -2,6 +2,7 @@
 ```
 void ESP(<Player> p)
 ```
+**Note**: `void` means no return values
 
 ## Description
 ESP's player `p`.
