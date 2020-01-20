@@ -27,8 +27,6 @@
 * [execCmd](#)
 * [addbind](#)
 * [addspawn](#)
-* [onlyIncludeInTable](#)
-* [removeTable](#)
 * [getPlayersByName](#)
 * [round](#)
 * [ESP](#)
