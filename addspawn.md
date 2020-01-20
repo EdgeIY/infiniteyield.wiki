@@ -10,6 +10,6 @@ Adds command `cmd` to execute on respawn with a delay in seconds of `sDelay`.
 ```lua
 --Note: This is just a snippet
 ["Function"] = function(args,speaker)
-  addspawn(esp,1)
+  addspawn("esp all",1)
 end
 ```
