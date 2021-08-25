@@ -8,7 +8,7 @@ Infinite Yield is an open-source admin commands script created by Edge, Zwolf, a
 * Source: [https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source](https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source)
 * Loadstring:
 ```lua
-loadstring(game:HttpGet(('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'),true))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
 ```
 
 ## Infinite Yield FD
@@ -17,5 +17,5 @@ loadstring(game:HttpGet(('https://raw.githubusercontent.com/EdgeIY/infiniteyield
 * Source: [https://pastebin.com/raw/MjBzRjmT](https://pastebin.com/raw/MjBzRjmT)
 * Loadstring:
 ```lua
-loadstring(game:HttpGet(('https://pastebin.com/raw/MjBzRjmT'),true))()
+loadstring(game:HttpGet('https://pastebin.com/raw/MjBzRjmT'))()
 ```
