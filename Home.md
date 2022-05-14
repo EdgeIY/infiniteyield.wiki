@@ -1,6 +1,6 @@
 Infinite Yield is an open-source admin commands script created by Edge, Zwolf, and Moon.
 
-* [Website](https://infinite.yiff.gg/)
+* [Website](https://infyiff.github.io/)
 * [Discord](https://discord.io/infiniteyield)
 
 ## Infinite Yield FE
