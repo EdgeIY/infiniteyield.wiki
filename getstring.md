@@ -1,19 +1,19 @@
 ## Documentation
 ```
-string getstring(<int> idx)
+string getstring(<int> idx, <table> args)
 ```
 **Note**: `int` is a whole number
 
 ## Description
-Combines the arguments after index `idx` into one string. This is useful when you have a string argument that might include spaces.
+Combines the arguments `args` after index `idx` into one string. This is useful when you have a string argument that might include spaces.
 
 **Tip**: Always make an argument that contains spaces your last argument
 
 ## Example
 ```lua
---Note: This is just a snippet
-["Function"] = function(args,speaker)
-  print(getstring(1))  
+-- Note: This is just a snippet
+["Function"] = function(args, speaker)
+  print(getstring(1, args))  
 end
 ```
 
