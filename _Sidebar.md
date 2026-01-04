@@ -10,6 +10,7 @@
 
 **Core Functions**
 * [getstring](https://github.com/EdgeIY/infiniteyield/wiki/getstring)
+* [parseBoolean](https://github.com/EdgeIY/infiniteyield/wiki/parseBoolean)
 * [getPlayer](https://github.com/EdgeIY/infiniteyield/wiki/getPlayer)
 * [notify](https://github.com/EdgeIY/infiniteyield/wiki/notify)
 * [randomString](https://github.com/EdgeIY/infiniteyield/wiki/randomString)
