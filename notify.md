@@ -1,6 +1,6 @@
 ## Documentation
 ```
-void notify(string title, string message)
+void notify(<string> title, <string> message)
 ```
 **Note**: `void` means no values are returned
 
