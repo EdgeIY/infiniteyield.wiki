@@ -2,13 +2,13 @@ Infinite Yield's core functions can be used in your commands. Keep in mind that 
 
 Example:
 ```lua
---Note: This is just a snippet
---Command: printname [plr]
-["Function"] = function(args,speaker) 
-  for k,v in pairs(getPlayer(args[1], speaker)) do
-    print(Players[v].Name)
-  end 
+-- Note: This is just a snippet
+-- Example of a possible command: printname [plr]
+["Function"] = function(args, speaker) 
+    for i, v in pairs(getPlayer(args[1], speaker)) do
+        print(Players[v].Name)
+    end 
 end
 ```
 
-In the above example, a function is used called `getPlayers` which means you can use IY player arguments with it (example: using `%team`).
+In the above example, a function is used called `getPlayer` which means you can use IY player arguments with it (example: using `%team`).
