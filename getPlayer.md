@@ -8,12 +8,12 @@ Grabs a list of players based on the inputted string `selector` or shorthand nam
 
 ## Example
 ```lua
---Note: This is just a snippet
-["Function"] = function(args,speaker)
-  local players = getPlayer(args[1], speaker) 
-  for k,v in pairs(players) do
-    print(Players[v].Name)
-  end 
+-- Note: This is just a snippet
+["Function"] = function(args, speaker)
+    local players = getPlayer(args[1], speaker) 
+    for i, v in pairs(players) do
+        print(Players[v].Name)
+    end 
 end
 ```
 
