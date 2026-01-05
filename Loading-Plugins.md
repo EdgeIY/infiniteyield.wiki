@@ -5,7 +5,11 @@ The first thing you need to do is to make sure that your filename is `PluginName
 Tip: If you are unable to see the extension of files, click the **View** tab at the top of the file explorer and check the box next to **File name extensions**:
 ![](https://vgy.me/ohxGWG.png)
 
-Once you've done that, you need to load the plugin in Infinite Yield. 
+Once you've done that, you need to load the plugin in Infinite Yield.
+
+---
+
+The below tutorial is a little outdated since you can just run the command `addallplugins` and then to test again just do `reloadplugin testplugin`. This is assuming your plugin's filename is `testplugin.iy`.
 
 1. Hover your mouse over **Infinite Yield FE** to open it up
 
