@@ -9,8 +9,8 @@ Unbinds `key` from `cmd`. The value of `key` should be `tostring(Enum.KeyCode.KE
 
 ## Example
 ```lua
---Note: This is just a snippet
-["Function"] = function(args,speaker)
-  unkeybind('esp',tostring(Enum.KeyCode.W))
+-- Note: This is just a snippet
+["Function"] = function(args, speaker)
+    unkeybind("toggleswim", tostring(Enum.KeyCode.C))
 end
 ```
