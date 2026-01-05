@@ -8,8 +8,9 @@ Binds `cmd` to key `key`. The value of `key` should be `tostring(Enum.KeyCode.KE
 
 ## Example
 ```lua
---Note: This is just a snippet
-["Function"] = function(args,speaker)
-  addbind('esp',tostring(Enum.KeyCode.W))
+-- Note: This is just a snippet
+-- This would add a new bind that toggles swim with the C key.
+["Function"] = function(args, speaker)
+    addbind("toggleswim", tostring(Enum.KeyCode.C))
 end
 ```
