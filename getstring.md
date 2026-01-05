@@ -13,7 +13,7 @@ Combines the arguments `args` after index `idx` into one string. This is useful 
 ```lua
 -- Note: This is just a snippet
 ["Function"] = function(args, speaker)
-  print(getstring(1, args))  
+    print(getstring(1, args))  
 end
 ```
 
