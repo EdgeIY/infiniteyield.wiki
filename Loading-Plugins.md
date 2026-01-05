@@ -9,11 +9,11 @@ Once you've done that, you need to load the plugin in Infinite Yield.
 
 1. Hover your mouse over **Infinite Yield FE** to open it up
 
-![](https://vgy.me/PTEzl7.png)
+![](https://files.catbox.moe/g9i8wl.png)
 
 2. Click the cog in the top right corner of the GUI to pull up the settings. 
 
-![](https://vgy.me/YaJktz.png)
+![](https://files.catbox.moe/e90dni.png)
 
 3. Next to **Plugins** click the **Edit** button. 
 
