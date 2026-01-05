@@ -10,6 +10,6 @@ Executes the command `cmdstr` from `speaker`'s perspective. If `speaker` is not 
 ```lua
 -- Note: This is just a snippet
 ["Function"] = function(args, speaker)
-    execCmd("rj", speaker) -- same as execCmd("rj")
+    execCmd("rj", speaker) -- if you ran the command yourself, then it's the same as execCmd("rj")
 end
 ```
