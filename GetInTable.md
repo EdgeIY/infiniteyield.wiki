@@ -8,8 +8,8 @@ Returns the index of a value in a table. Returns the index if the value is found
 
 ## Example
 ```lua
---Note: This is just a snippet
+-- Note: This is just a snippet
 ["Function"] = function(args,speaker) 
-  print(GetInTable(getPlayer(args[1]),"ROBLOX")) --> false
+    print(GetInTable(getPlayer(args[1]), "ROBLOX")) --> false
 end
 ```
