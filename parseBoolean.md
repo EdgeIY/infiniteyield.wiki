@@ -20,9 +20,37 @@ Returns what you've used for `default` (or `false`) if none of the above strings
 -- Example of a possible command: shouldreset true
 ["Function"] = function(args, speaker) 
     if parseBoolean(args[1]) then
-        print("Player should reset.")
+        notify("Player should reset.")
     else
-        print("Player should not reset.")
+        notify("Player should not reset.")
     end
 end
 ```
+
+<details>
+<summary>Click here for a full plugin example</summary>
+
+```lua
+local Plugin = {
+    ["PluginName"] = "wiki example",
+    ["PluginDescription"] = "an example from the wiki",
+    ["Commands"] = {
+        ["shouldreset"] = {
+            ["ListName"] = "shouldreset [boolean]",
+            ["Description"] = "DESCRIPTION HERE",
+            ["Aliases"] = {},
+            ["Function"] = function(args, speaker)
+                if parseBoolean(args[1]) then
+                    notify("Player should reset.")
+                else
+                    notify("Player should not reset.")
+                end
+            end
+        }
+    }
+}
+
+return Plugin
+```
+
+</details>
