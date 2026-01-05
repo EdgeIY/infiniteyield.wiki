@@ -9,10 +9,8 @@ Refreshes player `p`.
 
 ## Example
 ```lua
---Note: This is just a snippet
-["Function"] = function(args,speaker) 
-  for k,v in pairs(getPlayer(arg[1]),speaker) do
-    refresh(Players[v])
-  end
+-- Note: This is just a snippet
+["Function"] = function(args, speaker) 
+    refresh(speaker)
 end
 ```
