@@ -1,3 +1,7 @@
+If you want to test any commands you make to see if they error, run the `debug` command in Infinite Yield so errors actually get sent to console. This command does not show up in the command list, just type it and press enter.
+
+\* \* \*
+
 Once you have a plugin setup, you are ready to start adding commands in the `Commands` table. Each command is a key in the table that is usually named the command.
 
 Here is the keys for each command table:
