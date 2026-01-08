@@ -15,6 +15,7 @@
 * [notify](https://github.com/EdgeIY/infiniteyield/wiki/notify)
 * [randomString](https://github.com/EdgeIY/infiniteyield/wiki/randomString)
 * [splitString](https://github.com/EdgeIY/infiniteyield/wiki/splitString)
+* [toClipboard](https://github.com/EdgeIY/infiniteyield/wiki/toClipboard)
 * [Time](https://github.com/EdgeIY/infiniteyield/wiki/Time)
 * [FindInTable](https://github.com/EdgeIY/infiniteyield/wiki/FindInTable)
 * [GetInTable](https://github.com/EdgeIY/infiniteyield/wiki/GetInTable)
